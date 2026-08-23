@@ -39,10 +39,10 @@ An elite AI-driven career platform that reverse-engineers ATS algorithms using d
 
 ---
 
-### 🏋️ EventFit AI — AI-Powered Fitness & Event Intelligence Platform
-An intelligent platform combining fitness tracking with AI-driven event discovery and scheduling. Designed to bridge the gap between personal health goals and community-driven fitness events through smart recommendations and dynamic personalization.
+### 👗 [EventFit AI](https://eventfitai.netlify.app/) — Your Campus & Occasion Stylist
+An AI-powered styling platform that generates personalized outfit recommendations tailored to campus events and occasions. Bridging the gap between AI intelligence and everyday fashion decisions for students.
 
-`TypeScript` `AI APIs` `React / Next.js` `Vercel`
+`AI APIs` `Netlify` `Prompt Engineering`
 
 ---
 
@@ -72,6 +72,7 @@ Leading the overarching architectural development of a centralized robotics and 
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-%2300C7B7.svg?style=for-the-badge&logo=netlify&logoColor=white)
 
 **AI & Hardware**
 
@@ -95,7 +96,7 @@ Leading the overarching architectural development of a centralized robotics and 
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RudraS-Chauhan&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=RudraS-Chauhan&theme=dark&hide_border=false)
+![GitHub Streak](https://streak-stats.demolab.com/?user=RudraS-Chauhan&theme=dark&hide_border=false)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RudraS-Chauhan&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
@@ -135,7 +136,7 @@ Leading the overarching architectural development of a centralized robotics and 
 
 <div align="center">
 
-[![Profile Views](https://visitcount.itsvg.in/api?id=RudraS-Chauhan&icon=0&color=0)](https://visitcount.itsvg.in)
+![Profile Views](https://komarev.com/ghpvc/?username=RudraS-Chauhan&color=brightgreen&style=for-the-badge&label=PROFILE+VIEWS)
 
 *Open to collaborations that push the boundary between intelligence and hardware.*
 
